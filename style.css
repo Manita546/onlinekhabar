@@ -1,0 +1,75 @@
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 200px;   
+}
+.navbar{
+    display: flex;
+    background-color:blueviolet;
+    color:white;
+    justify-content: space-around;
+}
+.links{
+    display: flex;
+    gap: 100px;
+}
+.links li{
+    list-style: none;
+}
+.head tr{
+      background-color: darkslategray;                                                            
+      text-decoration-color: black;
+}
+.etable th {
+    align-items: center;
+    border: 2px solid;
+   
+}
+.etable tr{
+    
+    height: 100px;
+    width: 60px;
+}
+.esign td{
+    align-items: center;
+    border: 2px solid ;
+    height: 80px;
+    width: 150px;
+}
+.esign img {
+    display: flex;  
+    object-fit: cover; 
+}
+.bar {
+    position:relative;
+    background-color:skyblue;
+    height: 20px;
+    width: 80px;
+}
+.bar2{
+    position:relative;
+    background-color:green;
+    height: 20px;
+    width: 50px;
+}
+.bar3 {
+    position:relative;
+    background-color:red;
+    height: 20px;
+    width: 20px;
+}
+.bar4 {
+    position:relative;
+    background-color:orchid;
+    height: 20px;
+    width: 10px;
+}
+button{
+    background-color: black;
+    cursor: pointer;
+}
+button: hover{
+    
+}
+
+
